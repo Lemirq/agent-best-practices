@@ -1,0 +1,61 @@
+{
+  "name": "agent-best-practices",
+  "metadata": {
+    "description": "10 skills covering the complete lifecycle of building production AI agents -- from prompting fundamentals to multi-agent systems and security hardening.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "agent-foundations",
+      "description": "Foundation skills for building AI agents: prompting patterns, memory design, and architecture planning.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/agent-learning-guide",
+        "./skills/agent-prompting-patterns",
+        "./skills/agent-memory-design",
+        "./skills/agent-architecture-design"
+      ]
+    },
+    {
+      "name": "agent-intermediate",
+      "description": "Intermediate skills for building robust agent systems: workflow graphs, context engineering, and RAG pipelines.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/agent-workflow-graphs",
+        "./skills/agent-context-engineering",
+        "./skills/agent-rag-pipeline"
+      ]
+    },
+    {
+      "name": "agent-advanced",
+      "description": "Advanced skills for production agents: multi-agent coordination, evaluation workflows, and security patterns.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/agent-multi-agent-design",
+        "./skills/agent-eval-workflow",
+        "./skills/agent-security-patterns"
+      ]
+    },
+    {
+      "name": "all-agent-skills",
+      "description": "All 10 agent-building skills -- the complete learning path from beginner to production.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/agent-learning-guide",
+        "./skills/agent-prompting-patterns",
+        "./skills/agent-memory-design",
+        "./skills/agent-architecture-design",
+        "./skills/agent-workflow-graphs",
+        "./skills/agent-context-engineering",
+        "./skills/agent-rag-pipeline",
+        "./skills/agent-multi-agent-design",
+        "./skills/agent-eval-workflow",
+        "./skills/agent-security-patterns"
+      ]
+    }
+  ]
+}

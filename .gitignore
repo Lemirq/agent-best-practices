@@ -1,0 +1,15 @@
+# Source PDFs (copyrighted, not for distribution)
+*.pdf
+
+# OS files
+.DS_Store
+**/.DS_Store
+
+# Editor files
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+.env.local
