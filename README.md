@@ -4,7 +4,7 @@
 ![Format](https://img.shields.io/badge/format-Agent%20Skills-green)
 ![License](https://img.shields.io/badge/license-Apache%202.0-orange)
 
-10 [Agent Skills](https://agentskills.io) that teach AI agents how to build production AI agent systems, distilled from the principles in two excellent books on AI engineering by [Mastra](https://mastra.ai) and Sam Bhagwat: [**Principles of Building AI Agents**](https://mastra.ai/books/principles-of-building-ai-agents) and [**Patterns for Building AI Agents**](https://mastra.ai/books/patterns-for-building-ai-agents).
+10 [Agent Skills](https://agentskills.io) that teach AI agents how to build production AI agent systems, distilled from the principles in two excellent books on AI engineering by [Mastra](https://mastra.ai) and Sam Bhagwat: [**Principles of Building AI Agents**](https://mastra.ai/books/principles-of-building-ai-agents) and [**Patterns for Building AI Agents**](https://mastra.ai/books/patterns-of-building-ai-agents).
 
 If you're getting into AI engineering, those two books are the best starting point -- they cover the complete lifecycle from writing your first prompt to shipping hardened multi-agent systems to production. These skills package that knowledge into a structured, progressive curriculum that both you and your AI agents can learn from.
 
@@ -199,7 +199,7 @@ These skills are built on two books by [Mastra](https://mastra.ai) and Sam Bhagw
 
 - **[Principles of Building AI Agents](https://mastra.ai/books/principles-of-building-ai-agents)** (2nd Edition, 2025) by Sam Bhagwat -- The foundational text. Covers everything from prompting and memory to tools, MCP, graph-based workflows, RAG, multi-agent systems, evals, and deployment. If you read one book on AI engineering, make it this one.
 
-- **[Patterns for Building AI Agents](https://mastra.ai/books/patterns-for-building-ai-agents)** (2025) -- The production companion. Focuses on the hard-won patterns that separate prototypes from production: architecture evolution, context engineering, systematic evaluation workflows, and security hardening. Read this when you're ready to ship.
+- **[Patterns for Building AI Agents](https://mastra.ai/books/patterns-of-building-ai-agents)** (2025) -- The production companion. Focuses on the hard-won patterns that separate prototypes from production: architecture evolution, context engineering, systematic evaluation workflows, and security hardening. Read this when you're ready to ship.
 
 Together, these books cover the full stack of AI agent development -- from "how do I write a system prompt" to "how do I prevent prompt injection in a multi-agent system processing untrusted content." The skills in this repo distill their principles into structured, actionable guidance that AI agents can follow directly.
 
